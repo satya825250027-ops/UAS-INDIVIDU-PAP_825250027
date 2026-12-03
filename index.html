@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TripZap - Yacht Rental</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR + DROPDOWN -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="logo" href="#">Trip<span>Zap</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Home</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Home One</a></li>
+              <li><a class="dropdown-item" href="#">Home Two</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Yesht Rent</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Yacht List</a></li>
+              <li><a class="dropdown-item" href="#">Yacht Details</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Destinations</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Caribbean</a></li>
+              <li><a class="dropdown-item" href="#">Mediterranean</a></li>
+              <li><a class="dropdown-item" href="#">Bali</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Blog</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Blog List</a></li>
+              <li><a class="dropdown-item" href="#">Blog Details</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SLIDER -->
+  <div id="slider" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="hero h1"><div><h1>Our Premier Boats</h1><a href="#" class="btn mt-3">Discover More</a></div></div>
+      </div>
+      <div class="carousel-item">
+        <div class="hero h2"><div><h1>Sail Your Dream</h1><a href="#" class="btn mt-3">Discover More</a></div></div>
+      </div>
+      <div class="carousel-item">
+        <div class="hero h3"><div><h1>Luxury On The Sea</h1><a href="#" class="btn mt-3">Discover More</a></div></div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" data-bs-target="#slider" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+    <button class="carousel-control-next" data-bs-target="#slider" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+  </div>
+
+  <!-- SEARCH BOX -->
+  <div class="container">
+    <div class="search-box">
+      <div class="row g-3 align-items-end">
+        <div class="col-md-3"><label>Pick - Up Date:</label><input type="date" class="form-control"></div>
+        <div class="col-md-3"><label>Drop - Up Date:</label><input type="date" class="form-control"></div>
+        <div class="col-md-3">
+          <label>Select Make</label>
+          <select class="form-select"><option>All Makes</option><option>Sailing Yacht</option><option>Speed Boat</option><option>Luxury Yacht</option></select>
+        </div>
+        <div class="col-md-3 d-grid"><button class="btn btn-cyan">Search</button></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT US -->
+  <section class="container py-5 my-5">
+    <div class="row align-items-center gx-lg-5 gy-4">
+      <div class="col-lg-6">
+        <div class="about-wrap"><img src="img/about.jpg" class="img img-about" alt="About Us"></div>
+      </div>
+      <div class="col-lg-6">
+        <div class="script">About Us</div>
+        <h2 class="serif display-5 mt-2">Welcome to Amanus, the best yachting platform</h2>
+        <p class="text-secondary mt-3">Simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the printer took this galley when an unknown printer scrambled it to make a type specimen book.</p>
+        <a href="#" class="btn btn-cyan mt-2">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WELCOME -->
+  <section class="welcome">
+    <div class="container-fluid px-0">
+      <div class="row g-0">
+        <div class="col-lg-6"><img src="img/welcome.jpg" class="img h-100" alt="Welcome"></div>
+        <div class="col-lg-6">
+          <div class="welcome-box h-100 d-flex flex-column justify-content-center">
+            <h2 class="display-4 fw-bold">Welcome!</h2>
+            <p class="my-4">We charter professionally crewed, luxury yachts throughout the Caribbean from the British Virgin Islands (BVI) to the Grenadines!</p>
+            <div><a href="#" class="btn btn-cyan">View Special Offers</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLEET -->
+  <section class="container py-5 my-5" id="fleet">
+    <div class="text-center mb-5">
+      <div class="script">For Sale &amp; Rent</div>
+      <h2 class="serif display-5">Fleet of Luxury Boats</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="boat-card">
+          <img src="img/boat1.jfif" class="img" alt="Aperahama Yacht">
+          <div class="p-4">
+            <h4 class="serif">Aperahama Yacht</h4>
+            <p class="my-3"><span class="stars">★★★★★</span> <small class="text-secondary">(5.00 Rating)</small></p>
+            <hr>
+            <div class="d-flex justify-content-between align-items-center">
+              <div><small class="serif">From</small><div class="price">$10 - $300</div></div>
+              <a href="#" class="btn btn-book">Book Now →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="boat-card">
+          <img src="img/boat2.jpg" class="img" alt="Pershing 2023 Yacht">
+          <div class="p-4">
+            <h4 class="serif">Pershing 2023 Yacht</h4>
+            <p class="my-3"><span class="stars">★★★★★</span> <small class="text-secondary">(5.00 Rating)</small></p>
+            <hr>
+            <div class="d-flex justify-content-between align-items-center">
+              <div><small class="serif">From</small><div class="price">$10 - $300</div></div>
+              <a href="#" class="btn btn-book">Book Now →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="boat-card">
+          <img src="img/boat3.jfif" class="img" alt="Parahita Yacht">
+          <div class="p-4">
+            <h4 class="serif">Parahita Yacht</h4>
+            <p class="my-3"><span class="stars">★★★★★</span> <small class="text-secondary">(5.00 Rating)</small></p>
+            <hr>
+            <div class="d-flex justify-content-between align-items-center">
+              <div><small class="serif">From</small><div class="price">$10 - $300</div></div>
+              <a href="#" class="btn btn-book">Book Now →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="container py-5 my-5" id="services">
+    <div class="text-center mb-5">
+      <div class="script">What We Offer</div>
+      <h2 class="serif display-5">Our Best Services</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><path d="M12 7.5V21M8 11h8M4 14a8 8 0 0 0 16 0M4 14H2M20 14h2"/></svg></div>
+          <h4 class="serif">Yacht Charter</h4>
+          <p class="text-secondary mb-0">Charter a fully crewed yacht for a day, a week or longer, tailored to your travel plan.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div>
+          <h4 class="serif">Island Tours</h4>
+          <p class="text-secondary mb-0">Explore hidden bays and island getaways with experienced local captains and guides.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></svg></div>
+          <h4 class="serif">Safety &amp; Support</h4>
+          <p class="text-secondary mb-0">Certified crew, full insurance and 24/7 support so you can relax on every voyage.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M3 16c3 0 3 2 6 2s3-2 6-2 3 2 6 2M3 11c3 0 3 2 6 2s3-2 6-2 3 2 6 2M12 3v6M12 3l5 5h-5"/></svg></div>
+          <h4 class="serif">Fishing Trips</h4>
+          <p class="text-secondary mb-0">Deep sea and coastal fishing trips with all the equipment and guidance included.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.2-7-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 15.8 12 21 12 21z"/></svg></div>
+          <h4 class="serif">Wedding &amp; Events</h4>
+          <p class="text-secondary mb-0">Celebrate weddings, birthdays and corporate events with an unforgettable sea view.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></svg></div>
+          <h4 class="serif">Professional Crew</h4>
+          <p class="text-secondary mb-0">Friendly captains, chefs and hosts dedicated to making your trip effortless.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS MOSAIC -->
+  <section class="container pb-5 mb-5" id="destination">
+    <div class="text-center mb-5">
+      <div class="script">Top Places</div>
+      <h2 class="serif display-5">Popular Destinations</h2>
+    </div>
+    <div class="mosaic">
+      <a href="#" class="tile t1"><img src="img/hero1.jpg" class="img" alt="Caribbean"><span>Caribbean</span></a>
+      <a href="#" class="tile t2"><img src="img/boat1.jfif" class="img" alt="Mediterranean"><span>Mediterranean</span></a>
+      <a href="#" class="tile t3"><img src="img/hero2.jfif" class="img" alt="Bali"><span>Bali</span></a>
+      <a href="#" class="tile t4"><img src="img/boat3.jfif" class="img" alt="Maldives"><span>Maldives</span></a>
+      <a href="#" class="tile t5"><img src="img/hero3.jpg" class="img" alt="Greek Islands"><span>Greek Islands</span></a>
+    </div>
+  </section>
+
+  <!-- VIDEO + COUNTER -->
+  <section class="video-banner" id="counter">
+    <div class="container text-center">
+      <button type="button" class="play-btn" data-bs-toggle="modal" data-bs-target="#videoModal" aria-label="Play video">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <h2 class="serif display-5 text-white mt-4 mb-5">Experience The Sea Like Never Before</h2>
+      <div class="row g-4">
+        <div class="col-6 col-lg-3"><div class="count-num"><span class="counter" data-target="250">0</span>+</div><div class="count-label">Luxury Yachts</div></div>
+        <div class="col-6 col-lg-3"><div class="count-num"><span class="counter" data-target="1200">0</span>+</div><div class="count-label">Happy Clients</div></div>
+        <div class="col-6 col-lg-3"><div class="count-num"><span class="counter" data-target="45">0</span></div><div class="count-label">Destinations</div></div>
+        <div class="col-6 col-lg-3"><div class="count-num"><span class="counter" data-target="15">0</span>+</div><div class="count-label">Years Experience</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="container py-5 my-5" id="testimonial">
+    <div class="text-center mb-5">
+      <div class="script">Testimonials</div>
+      <h2 class="serif display-5">What Our Clients Say</h2>
+    </div>
+    <div id="testi" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="testi-box">
+            <div class="avatar"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg></div>
+            <p class="testi-text">“An unforgettable week in the Caribbean. The crew was friendly, the yacht was spotless and every detail was taken care of.”</p>
+            <div class="stars">★★★★★</div>
+            <h5 class="serif mt-2 mb-0">Michael Anderson</h5>
+            <small class="text-secondary">Business Owner</small>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="testi-box">
+            <div class="avatar"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg></div>
+            <p class="testi-text">“Booking was quick and easy. We celebrated our anniversary at sunset and it was simply magical. Highly recommended!”</p>
+            <div class="stars">★★★★★</div>
+            <h5 class="serif mt-2 mb-0">Sophia Martinez</h5>
+            <small class="text-secondary">Travel Blogger</small>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="testi-box">
+            <div class="avatar"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg></div>
+            <p class="testi-text">“Professional service from start to finish. Our company retreat on the water was the best we have ever had.”</p>
+            <div class="stars">★★★★★</div>
+            <h5 class="serif mt-2 mb-0">David Wilson</h5>
+            <small class="text-secondary">Event Manager</small>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-indicators testi-dots">
+        <button type="button" data-bs-target="#testi" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#testi" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#testi" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="team-section py-5" id="team">
+    <div class="container py-5">
+      <div class="text-center mb-5">
+        <div class="script">Our Crew</div>
+        <h2 class="serif display-5">Meet Our Expert Team</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="team-card">
+            <div class="team-photo"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg></div>
+            <h5 class="serif mt-3 mb-0">James Carter</h5><small class="text-secondary">Head Captain</small>
+            <div class="team-social"><a href="#">f</a><a href="#">t</a><a href="#">in</a></div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="team-card">
+            <div class="team-photo"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg></div>
+            <h5 class="serif mt-3 mb-0">Emily Johnson</h5><small class="text-secondary">Tour Manager</small>
+            <div class="team-social"><a href="#">f</a><a href="#">t</a><a href="#">in</a></div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="team-card">
+            <div class="team-photo"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg></div>
+            <h5 class="serif mt-3 mb-0">Robert Brown</h5><small class="text-secondary">Chief Engineer</small>
+            <div class="team-social"><a href="#">f</a><a href="#">t</a><a href="#">in</a></div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="team-card">
+            <div class="team-photo"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg></div>
+            <h5 class="serif mt-3 mb-0">Olivia Davis</h5><small class="text-secondary">Guest Relations</small>
+            <div class="team-social"><a href="#">f</a><a href="#">t</a><a href="#">in</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="container py-5 my-5" id="blog">
+    <div class="text-center mb-5">
+      <div class="script">Latest News</div>
+      <h2 class="serif display-5">News &amp; Articles</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <a href="#" class="blog-main">
+          <img src="img/hero1.jpg" class="img" alt="Featured article">
+          <div class="blog-main-text">
+            <small>March 12, 2025 &nbsp;|&nbsp; By Admin</small>
+            <h3 class="serif">Top 10 Tips For Your First Yacht Charter Experience</h3>
+            <span class="read-more">Read More →</span>
+          </div>
+        </a>
+      </div>
+      <div class="col-lg-6">
+        <div class="row g-4">
+          <div class="col-sm-6">
+            <div class="blog-card">
+              <img src="img/boat1.jfif" class="img" alt="Article 1">
+              <div class="p-3"><small class="text-secondary">March 05, 2025</small><h6 class="serif mt-1">Best Islands To Visit By Boat This Year</h6><a href="#" class="read-more">Read More →</a></div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="blog-card">
+              <img src="img/boat2.jpg" class="img" alt="Article 2">
+              <div class="p-3"><small class="text-secondary">February 27, 2025</small><h6 class="serif mt-1">How To Choose The Perfect Yacht</h6><a href="#" class="read-more">Read More →</a></div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="blog-card">
+              <img src="img/boat3.jfif" class="img" alt="Article 3">
+              <div class="p-3"><small class="text-secondary">February 18, 2025</small><h6 class="serif mt-1">Safety Guide For Sea Adventures</h6><a href="#" class="read-more">Read More →</a></div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="blog-card">
+              <img src="img/hero3.jpg" class="img" alt="Article 4">
+              <div class="p-3"><small class="text-secondary">February 10, 2025</small><h6 class="serif mt-1">Sunset Cruises: What To Expect</h6><a href="#" class="read-more">Read More →</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARTER CTA (di atas footer) -->
+  <section class="charter-cta text-center">
+    <div class="container">
+      <h2 class="serif display-5">Interested in Chartering<br>Your Yacht?</h2>
+      <p class="text-secondary my-4 mx-auto">If you're already an Oyster yacht owner and considering offering for please, contact making the most of this valuable opportunity.</p>
+      <a href="#" class="btn btn-outline-cyan">Contact Manager</a>
+    </div>
+  </section>
+
+  <!-- FOOTER (4 kolom) -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <a class="logo logo-light" href="#">Trip<span>Zap</span></a>
+          <p class="mt-3">Lorem ipsum dolor sit amet, consec tetur elit eiusmod tempor incididunt labore dolore magna aliqua consec tetur adipis icing elite</p>
+          <div class="footer-social"><a href="#">f</a><a href="#">P</a><a href="#">ig</a><a href="#">in</a></div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h5 class="serif footer-title">Quicklinks</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Yesht Rent</a></li>
+            <li><a href="#destination">Destination</a></li>
+            <li><a href="#">Pages</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h5 class="serif footer-title">Get In Touch</h5>
+          <div class="contact-item"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><strong>Location:</strong><br>2976 Sunrise Avenue, Las Vegas</div></div>
+          <div class="contact-item"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><strong>Email:</strong><br>example@mail.com</div></div>
+          <div class="contact-item"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><div><strong>Phone:</strong><br>+8 91230 456 789</div></div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h5 class="serif footer-title">Gallery</h5>
+          <div class="footer-gallery">
+            <img src="img/boat1.jfif" class="img" alt="Gallery 1">
+            <img src="img/hero1.jpg" class="img" alt="Gallery 2">
+            <img src="img/boat2.jpg" class="img" alt="Gallery 3">
+            <img src="img/hero3.jpg" class="img" alt="Gallery 4">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <div class="container text-center">Boat Trip @2025. Boat All Rights Reserved By <a href="#">Dream IT</a></div>
+    </div>
+  </footer>
+
+  <!-- TOMBOL SCROLL UP (kiri) -->
+  <button type="button" id="scrollUp" class="float-btn scroll-up" aria-label="Scroll ke atas">
+    <svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg>
+  </button>
+
+  <!-- TOMBOL CHAT (kanan) -->
+  <button type="button" class="float-btn chat-btn" data-bs-toggle="modal" data-bs-target="#chatModal" aria-label="Chat">
+    <svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>
+  </button>
+
+  <!-- MODAL CHAT -->
+  <div class="modal fade" id="chatModal" tabindex="-1" aria-labelledby="chatTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fs-6" id="chatTitle">Silahkan berikan pesan disini!</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="chatForm">
+          <div class="modal-body">
+            <div class="mb-3"><label for="chatNama" class="form-label">Nama</label><input type="text" class="form-control" id="chatNama" placeholder="Masukkan nama Anda" required></div>
+            <div class="mb-3"><label for="chatEmail" class="form-label">Email</label><input type="email" class="form-control" id="chatEmail" placeholder="nama@example.com" required></div>
+            <div class="mb-1"><label for="chatPesan" class="form-label">Isi Pesan</label><textarea class="form-control" id="chatPesan" rows="4" placeholder="Tuliskan pesan Anda di sini..." required></textarea></div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+            <button type="submit" class="btn btn-primary">kirim pesan</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL VIDEO -->
+  <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-dark">
+        <div class="modal-header border-0"><h5 class="modal-title text-white fs-6">TripZap Video</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button></div>
+        <div class="modal-body p-0"><img src="img/hero1.jpg" class="img" alt="Video preview" style="max-height:60vh"></div>
+        <div class="modal-footer border-0 justify-content-center text-white-50 small">Letakkan file video Anda (video.mp4) di sini dengan tag &lt;video&gt;.</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
